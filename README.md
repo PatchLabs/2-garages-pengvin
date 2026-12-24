@@ -1,5 +1,7 @@
 # Two-Car Garages
 
+![Two cars parked in one garage — the second spot doing its job](docs/two-car-garage.png)
+
 Doubles the cars each story-mode garage can hold — from one to two — for the
 title build **1.0.2.1**, on Linux via [PengVIn](https://github.com/PengVIn).
 
@@ -50,6 +52,13 @@ mv   "<game>/pack/story000/story000.rpf.orig" "<game>/pack/story000/story000.rpf
 rm -rf ~/.local/share/PengVIn/mods/two-car-garages
 ```
 
+`story000.rpf.orig` is your untouched archive, kept by a *rename* — it costs no
+extra disk (the ~20 GB is the rebuilt archive, which exists either way). It is
+also what makes the revert above a one-liner, and what a re-run of the installer
+uses as its clean source. Once you've confirmed the mod works you may delete it
+to reclaim the space — but then reverting means restoring the original archive
+yourself, and `install.sh` will refuse to run again without it.
+
 ## How it works
 
 Garage capacity is driven by two game-data files packed inside the 20 GB
@@ -81,6 +90,7 @@ original archive, and its diagnostics stay dormant unless invoked.
 ├── garage-probe/     # source of the signature-switch helper (+ diagnostics)
 ├── watcher/          # file-read diagnostic used during development
 ├── sdk/pengvin-mod/  # vendored PengVIn mod ABI (GPL-3.0-or-later)
+├── docs/             # README screenshot
 └── CREDITS.md        # full attribution + license notices
 ```
 
