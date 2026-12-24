@@ -5,8 +5,11 @@
 Doubles the cars each story-mode garage can hold — from one to two — for the
 title build **1.0.2.1**, on Linux via [PengVIn](https://github.com/PengVIn).
 
-Each of the 11 garages gets a second parking spot, and the game counts, parks,
-and reloads both cars natively (no synthetic state).
+Each of the **11 one-car garages** gets a second parking spot — **11 extra
+spots in total** — so you can own and keep 11 more cars at the same time. Both
+spots are real garage slots: the game counts, parks, and reloads a car in
+either one natively (no synthetic state), and the second spot is retrievable
+through **Scooter Bros** just like the first.
 
 > **Based on** the *Two-Car Garages* concept, recorded garage spots, and edit
 > approach by **DarthPotato** —
