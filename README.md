@@ -6,6 +6,11 @@ title build **1.0.2.1**, on Linux via [PengVIn](https://github.com/PengVIn).
 Each of the 11 garages gets a second parking spot, and the game counts, parks,
 and reloads both cars natively (no synthetic state).
 
+> **Based on** the *Two-Car Garages* concept, recorded garage spots, and edit
+> approach by **DarthPotato** —
+> <https://github.com/DarthPotato/two-car-garages> (MIT). This is an independent
+> Linux / PengVIn implementation of the same effect; see [Credits](#credits).
+
 ## Requirements
 
 - **The game, build 1.0.2.1** (the leaked build this targets). Other builds will
@@ -68,13 +73,35 @@ original archive, and its diagnostics stay dormant unless invoked.
 ```
 2-garages-pengvin/
 ├── install.sh        # one-command installer
-├── data/             # edited nested archives (catalog_sp + realestate)
+├── data/             # edited nested archives + the source data/build script
+│   ├── garages.json  #   recorded spots (from DarthPotato's mod, MIT)
+│   ├── build011.js   #   edit script (adapted from twocar.js, MIT)
+│   └── *.rpf         #   the rebuilt catalog_sp + realestate archives
 ├── dist/             # prebuilt signature-switch helper (.so + mod.toml)
 ├── garage-probe/     # source of the signature-switch helper (+ diagnostics)
 ├── watcher/          # file-read diagnostic used during development
-└── sdk/pengvin-mod/  # vendored PengVIn mod ABI (GPL-3.0-or-later)
+├── sdk/pengvin-mod/  # vendored PengVIn mod ABI (GPL-3.0-or-later)
+└── CREDITS.md        # full attribution + license notices
 ```
+
+## Credits
+
+- **Original concept, recorded garage spots, and edit approach:**
+  [DarthPotato / Two-Car Garages](https://github.com/DarthPotato/two-car-garages)
+  (MIT). The 11 garages, their `garage_01 → garage_02` flip, the recorded
+  second-spot coordinates (`data/garages.json`), and the real-estate edit
+  (`data/build011.js`, adapted from their `twocar.js`) all come from that mod.
+  This repo is an independent Linux / PengVIn implementation of the same effect —
+  different delivery (a full-archive rebuild + signature switch, since PengVIn
+  has no Windows-style loose-file loader), and no save editing needed.
+- **vicerpf** by 0x000NULL (MIT): archive read/rebuild used by the installer.
+- **PengVIn mod ABI SDK** (GPL-3.0-or-later): vendored in `sdk/`.
+
+Full attribution and license notices: [CREDITS.md](CREDITS.md).
 
 ## License
 
-GPL-3.0-or-later, matching the vendored PengVIn mod ABI SDK.
+This project's own code (`install.sh`, `garage-probe/`, `watcher/`, `dist/`) is
+**GPL-3.0-or-later**, matching the vendored PengVIn mod ABI SDK (see `LICENSE`).
+The derived data and edit script (`data/garages.json`, `data/build011.js`) remain
+© the Two-Car Garages authors under **MIT** — see [CREDITS.md](CREDITS.md).

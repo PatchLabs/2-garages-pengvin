@@ -1,0 +1,173 @@
+{
+  "mod": "Two-Car Garages",
+  "version": "1.0.0",
+  "game_build": "1.0.2.1",
+  "note": "Spots recorded in game (2026-12-17). car1 replaces the game's own spot (slotid_vehicle_0), car2 is added as slotid_vehicle_1; both use the floor height of the game's own spot.",
+  "garages": [
+    {
+      "id": "0xD11302F8",
+      "name": "7th Ave Garage",
+      "template": "6c5cb4af",
+      "car2": {
+        "x": -1409.226,
+        "y": -695.266,
+        "heading": -2.9399
+      },
+      "car1": {
+        "x": -1405.884,
+        "y": -694.8,
+        "heading": -2.9858
+      }
+    },
+    {
+      "id": "0x25797657",
+      "name": "Atlantic Court Garage",
+      "template": "92e22515",
+      "car2": {
+        "x": 1821.762,
+        "y": 1019.0,
+        "heading": -1.5288
+      },
+      "car1": {
+        "x": 1821.141,
+        "y": 1022.003,
+        "heading": -1.6026
+      }
+    },
+    {
+      "id": "0x1D2920C4",
+      "name": "Bonita Court Garage",
+      "template": "88d22946",
+      "car2": {
+        "x": 1507.523,
+        "y": 2055.681,
+        "heading": -2.5319
+      },
+      "car1": {
+        "x": 1509.596,
+        "y": 2057.44,
+        "heading": -2.6178
+      }
+    },
+    {
+      "id": "0x03A8C82A",
+      "name": "Del Rio Boulevard Garage",
+      "template": "71817761",
+      "car2": {
+        "x": -976.704,
+        "y": 1378.421,
+        "heading": 0.0451
+      },
+      "car1": {
+        "x": -979.772,
+        "y": 1378.607,
+        "heading": -0.0268
+      }
+    },
+    {
+      "id": "0x3CE76600",
+      "name": "Mitchel Auto Center",
+      "template": "fbdb65dd",
+      "car2": {
+        "x": -5445.147,
+        "y": 3594.333,
+        "heading": 1.3662
+      },
+      "car1": {
+        "x": -5443.888,
+        "y": 3590.856,
+        "heading": 1.3451
+      }
+    },
+    {
+      "id": "0x3A65E599",
+      "name": "Paradise Garage",
+      "template": "cc8d0edc",
+      "car2": {
+        "x": -3991.196,
+        "y": -3001.869,
+        "heading": -2.9452
+      },
+      "car1": {
+        "x": -3987.734,
+        "y": -3002.066,
+        "heading": -2.9577
+      }
+    },
+    {
+      "id": "0x846AE545",
+      "name": "Persistence Road Garage",
+      "template": "4e8ad809",
+      "car2": {
+        "x": -1711.439,
+        "y": 2638.332,
+        "heading": -2.9605
+      },
+      "car1": {
+        "x": -1708.268,
+        "y": 2637.758,
+        "heading": -2.9969
+      }
+    },
+    {
+      "id": "0x6B73F22B",
+      "name": "Port Gellhorn Station Garage",
+      "template": "2da84101",
+      "car2": {
+        "x": -6629.895,
+        "y": 3658.843,
+        "heading": -2.8068
+      },
+      "car1": {
+        "x": -6626.262,
+        "y": 3659.74,
+        "heading": -2.8374
+      }
+    },
+    {
+      "id": "0x82398B06",
+      "name": "Shore Court Garage",
+      "template": "50981faa",
+      "car2": {
+        "x": 1947.199,
+        "y": 860.641,
+        "heading": -1.6622
+      },
+      "car1": {
+        "x": 1947.328,
+        "y": 863.904,
+        "heading": -1.6545
+      }
+    },
+    {
+      "id": "0x4035403B",
+      "name": "Vela Rota Drive Garage",
+      "template": "7a529a52",
+      "car2": {
+        "x": -6840.435,
+        "y": 14.559,
+        "heading": -1.4402
+      },
+      "car1": {
+        "x": -6840.405,
+        "y": 17.542,
+        "heading": -1.4673
+      }
+    },
+    {
+      "id": "0x7223969A",
+      "name": "Wyatt Motors",
+      "template": "31dfc18c",
+      "car2": {
+        "x": -2683.729,
+        "y": 4029.805,
+        "heading": -1.0741
+      },
+      "car1": {
+        "x": -2684.891,
+        "y": 4032.141,
+        "heading": -1.1136
+      }
+    }
+  ]
+}
