@@ -1,0 +1,6 @@
+name = "2-Garages Watcher"
+version = "0.2.0"
+author = "patchlabs"
+description = "Diagnostic: records every file path the title opens, and every read of story000.rpf (kind, compression, offset, source/destination sizes), to learn whether the catalog/realestate reads arrive decoded or raw. Claims story000.rpf transparently (PLAN_AS_USUAL, no after_read), so it cannot perturb the bytes the title receives."
+library = "libtwocar_watcher.so"
+enabled = true

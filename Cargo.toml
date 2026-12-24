@@ -1,0 +1,42 @@
+[workspace]
+resolver = "3"
+members = [
+    "sdk/pengvin-mod",
+    "watcher",
+    "garage-probe",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.98"
+license = "GPL-3.0-or-later"
+publish = false
+
+[workspace.dependencies]
+pengvin-mod = { path = "sdk/pengvin-mod" }
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+undocumented_unsafe_blocks = "allow"
+mem_forget = "warn"
+lossy_float_literal = "warn"
+unchecked_time_subtraction = "warn"
+map_err_ignore = "warn"
+dbg_macro = "warn"
+todo = "warn"
+unimplemented = "warn"
+let_underscore_future = "warn"
+
+[profile.release]
+debug = "line-tables-only"
+lto = "thin"
+
+[profile.quick]
+inherits = "release"
+lto = "off"
+incremental = true

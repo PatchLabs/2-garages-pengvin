@@ -1,0 +1,6 @@
+name = "2-Garages Garage Probe"
+version = "0.13.0"
+author = "patchlabs"
+description = "Read-only runtime diagnostic, plus one 3-byte in-memory patch (v0.13.0 signature switch: sete dl -> xor dl,dl at the archive signature check, so vicerpf-rebuilt archives load). Phase 1-2: item-database capacity model + live garage tree. Phase 3: memory reconnaissance — enumerates committed regions and scans host/reservation memory for a placed garage's guid and the slotid_vehicle_0/1 slot hashes. Every scan call reads only and runs under the host fault guard; the signature patch verifies its expected bytes first, so it cannot perturb the inventory, the save, or crash the title."
+library = "libgarage_probe.so"
+enabled = true

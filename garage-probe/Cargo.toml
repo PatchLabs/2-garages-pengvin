@@ -1,0 +1,17 @@
+[package]
+name = "garage-probe"
+description = "Read-only runtime diagnostic for the 2-garages-pengvin project: asks the title's own item-database natives what capacity and vehicle slots each garage archetype has"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+pengvin-mod = { workspace = true }
