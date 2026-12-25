@@ -104,8 +104,9 @@ cat <<EOF
 Two-Car Garages is installed. Launch the game through PengVIn and load your
 save — your garages now hold two cars each.
 
-To revert:
-    rm "$STORY_DIR/story000.rpf"
-    mv "$STORY_DIR/story000.rpf.orig" "$STORY_DIR/story000.rpf"
-    rm -rf "$MODS"
+To revert (archive and helper together):
+    "$REPO/uninstall.sh" "$GAME"
+
+Do not remove the helper mod alone while story000.rpf is still a symlink — the
+title will trap at the menu (README: "If the game crashes at the menu").
 EOF

@@ -50,6 +50,14 @@ Then launch the game through PengVIn and load your save.
 ## Revert
 
 ```sh
+./uninstall.sh /path/to/your/game-folder
+```
+
+`uninstall.sh` reverts both halves of the mod in the safe order — the archive
+goes back first, the helper last — and repairs a stranded install (see below).
+The manual equivalent:
+
+```sh
 rm   "<game>/pack/story000/story000.rpf"
 mv   "<game>/pack/story000/story000.rpf.orig" "<game>/pack/story000/story000.rpf"
 rm -rf ~/.local/share/PengVIn/mods/two-car-garages
@@ -61,6 +69,25 @@ also what makes the revert above a one-liner, and what a re-run of the installer
 uses as its clean source. Once you've confirmed the mod works you may delete it
 to reclaim the space — but then reverting means restoring the original archive
 yourself, and `install.sh` will refuse to run again without it.
+
+### If the game crashes at the menu
+
+The mod lives in two places that know nothing about each other: the rebuilt
+archive (the `story000.rpf` symlink) and the signature-switch helper mod. If
+the helper is ever removed or disabled — toggled off in PengVIn, dropped by a
+mods-folder cleanup, lost in an update — while the symlink is still active, the
+title's archive-signature check fails and the game traps at the menu within
+seconds, every launch. That state is *stranded*: the game still boots the
+rebuilt archive, but nothing relaxes the signature check anymore.
+
+The fix is always the same — put the original archive back:
+
+```sh
+./uninstall.sh /path/to/your/game-folder
+```
+
+It reverts both halves and also repairs a stranded install. Never remove the
+helper alone while `story000.rpf` is still a symlink.
 
 ## How it works
 

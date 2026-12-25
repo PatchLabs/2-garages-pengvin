@@ -1,6 +1,6 @@
 name = "Two-Car Garages"
 version = "0.13.0"
 author = "PatchLabs"
-description = "Signature-switch helper for the two-car-garages edit. It relaxes the title's archive-signature check so the game accepts the rebuilt story000.rpf that install.sh produces; without it the title rejects a rebuilt archive. Harmless with the original archive. The garage-capacity edit itself lives in the rebuilt archive, not in this library. Built from the 2-garages garage-probe; its diagnostics stay dormant unless invoked."
+description = "WARNING: do not disable or remove this mod while the rebuilt archive is active (story000.rpf is a symlink) — the title will trap at the menu. Uninstall with ./uninstall.sh, which reverts both halves together. Signature-switch helper for the two-car-garages edit. It relaxes the title's archive-signature check so the game accepts the rebuilt story000.rpf that install.sh produces; without it the title rejects a rebuilt archive. Harmless with the original archive. The garage-capacity edit itself lives in the rebuilt archive, not in this library. Built from the 2-garages garage-probe; its diagnostics stay dormant unless invoked."
 library = "libgarage_probe.so"
 enabled = true
